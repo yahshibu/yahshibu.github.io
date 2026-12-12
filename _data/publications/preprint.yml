@@ -1,3 +1,55 @@
+- title: "Edit What Matters: Context-Aware Sparse Inference for Visual Editing"
+  authors: "Daneul Kim, Masato Ishii, Akio Hayakawa, <u>Takashi Shibuya</u>, Jaesik Park, Yuki Mitsufuji"
+  year: 2026
+  links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2612.16694"
+    - label: "code"
+      url: "https://github.com/SonyResearch/slice-edit"
+    - label: "demo"
+      url: "https://carpedkm.github.io/projects/slice/index.html"
+
+- title: "Learning Editorial Decisions as Executable Caption Programs for Unscripted Entertainment"
+  authors: "Oh Hyun-Bin, Kazuki Shimada, Yuhta Takida, <u>Takashi Shibuya</u>, Tae-Hyun Oh, Yuki Mitsufuji"
+  year: 2026
+  links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2612.10873"
+
+- title: "DIAL: Diffusion Post-Training for Inference-Time Adjustable Alignment by Reward Importance and Strength"
+  authors: "Masato Ishii, Akio Hayakawa, <u>Takashi Shibuya</u>, Yuki Mitsufuji"
+  year: 2026
+  links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2612.01075"
+
+- title: "V2SA-Bench: A Source-Aware Benchmark for Video-to-Spatial Audio Generation"
+  authors: "Saksham Singh Kushwaha, Kazuki Shimada, Koichi Saito, <u>Takashi Shibuya</u>, Yapeng Tian, Yuki Mitsufuji"
+  year: 2026
+  links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2611.40630"
+    - label: "demo"
+      url: "https://sakshamsingh1.github.io/v2sa-bench_webpage/"
+
+- title: "ThinkerBell: Understanding Before Generation for Track-Conditioned Video Motion Editing"
+  authors: "Minjung Shin, Sooyeon Go, Dongseok Shim, <u>Takashi Shibuya</u>, Shusuke Takahashi, Wei-Yao Wang, Youngjung Uh, Yuki Mitsufuji"
+  year: 2026
+  links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2611.40295"
+    - label: "demo"
+      url: "https://minjung-s.github.io/thinkerbell"
+
+- title: "VideoNPC: Agentic Navigation with Multimodal Memory and Predictive Control for Long-Video Understanding"
+  authors: "Wei-Yao Wang, Kazuya Tateishi, <u>Takashi Shibuya</u>, Shusuke Takahashi, Yuki Mitsufuji"
+  year: 2026
+  links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2611.35465"
+    - label: "demo"
+      url: "https://wywywang.github.io/VideoNPC-demo/"
+
 - title: "AVIO: Learning to Add and Remove Sounding Objects in Audiovisual Scenes"
   authors: "Weihan Xu, Kan Jen Cheng, Koichi Saito, Jingyu Shi, Tingle Li, Yisi Liu, Liming Wang, Masato Ishii, <u>Takashi Shibuya</u>, Gopala Anumanchipalli, Paul Pu Liang"
   year: 2026

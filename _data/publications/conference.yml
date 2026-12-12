@@ -3,6 +3,9 @@
   venue: "ACCV"
   venue_full: "Asian Conference on Computer Vision"
   year: 2026
+  links:
+    - label: "CVF"
+      url: "https://openaccess.thecvf.com/content/ACCV2026/html/Mizuochi_Pose_Mutation_Target-Pose-Free_Consistent_Pose_Exploration_for_Portrait_Generation_ACCV_2026_paper.html"
 
 - title: "Disen-Forcing: Disentangling Semantic Anchoring from Motion for Autoregressive Video Diffusion"
   authors: "Zhengyang Yu, Akio Hayakawa, Masato Ishii, Qingtao Yu, Xuesong Li, <u>Takashi Shibuya</u>, Yuki Mitsufuji, Jing Zhang"
