@@ -15,6 +15,8 @@
   links:
     - label: "arXiv"
       url: "https://arxiv.org/abs/2611.02822"
+    - label: "code"
+      url: "https://github.com/Dijkstra14/Disen-Forcing"
     - label: "demo"
       url: "https://disen-forcing.github.io/"
 
@@ -37,10 +39,12 @@
   links:
     - label: "arXiv"
       url: "https://arxiv.org/abs/2610.13549"
-    - label: "demo"
-      url: "https://elma-dataset.github.io/"
+    - label: "code"
+      url: "https://github.com/shun31y/elmabench"
     - label: "dataset"
       url: "https://huggingface.co/datasets/shun31y/ELMA"
+    - label: "demo"
+      url: "https://elma-dataset.github.io/"
 
 - title: "Spatio-Temporal Audio Language Modeling for Dynamic Sound Sources"
   authors: "Oh Hyun-Bin, Kazuki Shimada, Yuhta Takida, Kim Sung-Bin, Toshimitsu Uesaka, <u>Takashi Shibuya</u>, Kyeongyoon Lee, Tae-Hyun Oh, Yuki Mitsufuji"
@@ -52,6 +56,8 @@
       url: "https://arxiv.org/abs/2606.14141"
     - label: "code"
       url: "https://github.com/SonyResearch/ST-AudioLM"
+    - label: "dataset"
+      url: "https://huggingface.co/datasets/HBoh/ST-AudioQA"
     - label: "demo"
       url: "https://st-audiolm.github.io/"
 
