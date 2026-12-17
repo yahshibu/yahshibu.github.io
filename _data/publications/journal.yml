@@ -8,6 +8,8 @@
       url: "https://openreview.net/forum?id=Fi3Wob8YyE"
     - label: "arXiv"
       url: "https://arxiv.org/abs/2510.02110"
+    - label: "code"
+      url: "https://github.com/SonyResearch/soundreactor"
     - label: "demo"
       url: "https://koichi-saito-sony.github.io/soundreactor/"
 

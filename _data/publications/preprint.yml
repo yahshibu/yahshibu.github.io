@@ -23,15 +23,6 @@
     - label: "arXiv"
       url: "https://arxiv.org/abs/2612.01075"
 
-- title: "V2SA-Bench: A Source-Aware Benchmark for Video-to-Spatial Audio Generation"
-  authors: "Saksham Singh Kushwaha, Kazuki Shimada, Koichi Saito, <u>Takashi Shibuya</u>, Yapeng Tian, Yuki Mitsufuji"
-  year: 2026
-  links:
-    - label: "arXiv"
-      url: "https://arxiv.org/abs/2611.40630"
-    - label: "demo"
-      url: "https://sakshamsingh1.github.io/v2sa-bench_webpage/"
-
 - title: "ThinkerBell: Understanding Before Generation for Track-Conditioned Video Motion Editing"
   authors: "Minjung Shin, Sooyeon Go, Dongseok Shim, <u>Takashi Shibuya</u>, Shusuke Takahashi, Wei-Yao Wang, Youngjung Uh, Yuki Mitsufuji"
   year: 2026
@@ -88,6 +79,8 @@
   links:
     - label: "arXiv"
       url: "https://arxiv.org/abs/2512.07209"
+    - label: "code"
+      url: "https://github.com/SonyResearch/CoherentAVEdit"
 
 - title: "Forging and Removing Latent-Noise Diffusion Watermarks Using a Single Image"
   authors: "Anubhav Jain, Yuya Kobayashi, Naoki Murata, Yuhta Takida, <u>Takashi Shibuya</u>, Yuki Mitsufuji, Niv Cohen, Nasir Memon, Julian Togelius"

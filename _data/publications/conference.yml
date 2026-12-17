@@ -1,3 +1,32 @@
+- title: "Generating Visual Sounds The Hard Way"
+  authors: "Kan Jen Cheng, Tingle Li, Yisi Liu, Christian Simon, Zhi Zhong, Koichi Saito, Wei-Yao Wang, <u>Takashi Shibuya</u>, Shusuke Takahashi, Yuki Mitsufuji, Gopala Anumanchipalli"
+  venue: "ICLR"
+  venue_full: "International Conference on Learning Representations"
+  year: 2027
+
+- title: "PhysHuman: Physics Aware Human and Object Interaction Video and Dynamics Joint Generation"
+  authors: "Zixin Wang, Jiaben Chen, Zhiyang Dou, Hairui Yin, Haoyu Zhen, Julian Tanke, <u>Takashi Shibuya</u>, Koichi Saito, Yuki Mitsufuji, Chuang Gan"
+  venue: "ICLR"
+  venue_full: "International Conference on Learning Representations"
+  year: 2027
+
+- title: "SHARE: Rectified Half-Space Preservation for Balancing Concept Erasure and Retention"
+  authors: "Yuhta Takida, Naoki Murata, <u>Takashi Shibuya</u>, Masaaki Imaizumi, Chieh-Hsin Lai, Toshimitsu Uesaka, Yuki Mitsufuji"
+  venue: "ICLR"
+  venue_full: "International Conference on Learning Representations"
+  year: 2027
+
+- title: "V2SA-Bench: A Source-Aware Benchmark for Video-to-Spatial Audio Generation"
+  authors: "Saksham Singh Kushwaha, Kazuki Shimada, Koichi Saito, <u>Takashi Shibuya</u>, Yapeng Tian, Yuki Mitsufuji"
+  venue: "ICLR"
+  venue_full: "International Conference on Learning Representations"
+  year: 2027
+  links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2611.40630"
+    - label: "demo"
+      url: "https://sakshamsingh1.github.io/v2sa-bench_webpage/"
+
 - title: "Pose Mutation: Target-Pose-Free Consistent Pose Exploration for Portrait Generation"
   authors: "Masaru Mizuochi, <u>Takashi Shibuya</u>, Masato Ishii, Vali Lalioti"
   venue: "ACCV"
@@ -97,6 +126,8 @@
       url: "https://link.springer.com/chapter/10.1007/978-3-032-37020-4_37"
     - label: "arXiv"
       url: "https://arxiv.org/abs/2506.20995"
+    - label: "code"
+      url: "https://github.com/SonyResearch/step-by-step-v2a"
     - label: "demo"
       url: "https://ahykw.github.io/sbsv2a/"
 
