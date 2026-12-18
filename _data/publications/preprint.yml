@@ -1,3 +1,14 @@
+- title: "Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair"
+  authors: "Akio Hayakawa, Masato Ishii, <u>Takashi Shibuya</u>, Yuki Mitsufuji"
+  year: 2026
+  links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2612.27258"
+    - label: "code"
+      url: "https://github.com/SonyResearch/Understudy"
+    - label: "demo"
+      url: "https://ahykw.github.io/understudy/"
+
 - title: "Edit What Matters: Context-Aware Sparse Inference for Visual Editing"
   authors: "Daneul Kim, Masato Ishii, Akio Hayakawa, <u>Takashi Shibuya</u>, Jaesik Park, Yuki Mitsufuji"
   year: 2026

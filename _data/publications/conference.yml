@@ -3,18 +3,27 @@
   venue: "ICLR"
   venue_full: "International Conference on Learning Representations"
   year: 2027
+  links:
+    - label: "OpenReview"
+      url: "https://openreview.net/forum?id=f8mnyG0oJI"
 
 - title: "PhysHuman: Physics Aware Human and Object Interaction Video and Dynamics Joint Generation"
   authors: "Zixin Wang, Jiaben Chen, Zhiyang Dou, Hairui Yin, Haoyu Zhen, Julian Tanke, <u>Takashi Shibuya</u>, Koichi Saito, Yuki Mitsufuji, Chuang Gan"
   venue: "ICLR"
   venue_full: "International Conference on Learning Representations"
   year: 2027
+  links:
+    - label: "OpenReview"
+      url: "https://openreview.net/forum?id=lCtpemmPim"
 
 - title: "SHARE: Rectified Half-Space Preservation for Balancing Concept Erasure and Retention"
   authors: "Yuhta Takida, Naoki Murata, <u>Takashi Shibuya</u>, Masaaki Imaizumi, Chieh-Hsin Lai, Toshimitsu Uesaka, Yuki Mitsufuji"
   venue: "ICLR"
   venue_full: "International Conference on Learning Representations"
   year: 2027
+  links:
+    - label: "OpenReview"
+      url: "https://openreview.net/forum?id=f3IuZ7rXVD"
 
 - title: "V2SA-Bench: A Source-Aware Benchmark for Video-to-Spatial Audio Generation"
   authors: "Saksham Singh Kushwaha, Kazuki Shimada, Koichi Saito, <u>Takashi Shibuya</u>, Yapeng Tian, Yuki Mitsufuji"
@@ -22,6 +31,8 @@
   venue_full: "International Conference on Learning Representations"
   year: 2027
   links:
+    - label: "OpenReview"
+      url: "https://openreview.net/forum?id=o8dMgzvbS7"
     - label: "arXiv"
       url: "https://arxiv.org/abs/2611.40630"
     - label: "demo"
