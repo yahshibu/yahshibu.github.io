@@ -1,3 +1,12 @@
+- title: "Many Rigs, One Space: Canonicalizing Articulated Human Poses in Euclidean Space"
+  authors: "Julian Tanke, <u>Takashi Shibuya</u>, Dongseok Shim, Kengo Uchida, Abhinanda Ranjit Punnakkal, Koichi Saito, Christian Simon, Shusuke Takahashi, Yuki Mitsufuji"
+  venue: "TMLR"
+  venue_full: "Transactions on Machine Learning Research"
+  year: 2027
+  links:
+    - label: "OpenReview"
+      url: "https://openreview.net/forum?id=zxBgE1gJuV"
+
 - title: "SoundReactor: Frame-level Streaming Video-to-Audio Generation"
   authors: "Koichi Saito, Julian Tanke, Christian Simon, Masato Ishii, Kazuki Shimada, Zachary Novack, Zhi Zhong, Akio Hayakawa, <u>Takashi Shibuya</u>, Yuki Mitsufuji"
   venue: "TMLR"
